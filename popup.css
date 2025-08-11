@@ -1,0 +1,32 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background: #f4f4f4;
+    width: 400px;
+}
+h1 {
+    font-size: 18px;
+}
+button {
+    margin: 5px 0;
+    padding: 8px 12px;
+    width: 100%;
+    cursor: pointer;
+}
+#output {
+    margin-top: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+    background: white;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+ins {
+    background: #d4fcbc;
+    text-decoration: none;
+}
+del {
+    background: #fbb6b6;
+    text-decoration: line-through;
+}
