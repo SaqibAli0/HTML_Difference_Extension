@@ -1,17 +1,28 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html>
 <head>
-    <meta charset="UTF-8">
-    <title>HTML Diff Checker</title>
-    <link rel="stylesheet" href="popup.css">
+  <meta charset="utf-8">
+  <title>HTML Diff Pro</title>
+  <link rel="stylesheet" href="styles/popup.css">
 </head>
 <body>
-    <h1>HTML Diff Checker</h1>
-    <button id="captureBtn">Capture Baseline</button>
-    <button id="compareBtn">Compare with Baseline</button>
-    <div id="output"></div>
-    <script src="diff.min.js"></script>
-    <script src="popup.js"></script>
+  <div class="pane">
+    <div class="header">
+      <div class="logo">HTML<span>Diff</span></div>
+      <div class="subtitle">Pro</div>
+    </div>
+    <div class="actions">
+      <button id="capture" class="btn primary"><span class="ico">📸</span> Capture Baseline</button>
+      <button id="compare" class="btn"><span class="ico">🔍</span> Compare with Baseline</button>
+      <button id="history" class="btn"><span class="ico">📚</span> View History</button>
+    </div>
+    <div id="status" class="status"></div>
+    <div class="footer">
+      <button id="exportBtn" class="link">Export All Baselines</button>
+      <input id="importFile" type="file" style="display:none">
+      <button id="importBtn" class="link">Import Baselines</button>
+    </div>
+  </div>
+<script src="popup.js"></script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>HTML Side-by-side Diff</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">HTML Side-by-side Diff</div>
+    <div id="pageUrl" class="page-url"></div>
+    <button id="closeBtn">Close</button>
+  </div>
+  <div class="container">
+    <div class="pane left">
+      <h3>Baseline</h3>
+      <pre id="leftPre" class="code"></pre>
+    </div>
+    <div class="pane right">
+      <h3>Current</h3>
+      <pre id="rightPre" class="code"></pre>
+    </div>
+  </div>
+  <div class="controls">
+    <button id="toggleWhitespace">Toggle Whitespace View</button>
+    <button id="downloadBaseline">Download Baseline</button>
+    <button id="downloadCurrent">Download Current</button>
+  </div>
+  <script src="diff.js"></script>
+</body>
+</html>

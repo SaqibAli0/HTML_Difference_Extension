@@ -1,24 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "HTML Diff Checker",
-  "description": "Capture and compare HTML changes for the same page.",
-  "version": "1.0",
-  "permissions": [
-    "activeTab",
-    "storage",
-    "scripting"
-  ],
-  "action": {
-    "default_popup": "popup.html",
-    "default_icon": {
-      "16": "icon16.png",
-      "48": "icon48.png",
-      "128": "icon128.png"
-    }
-  },
-  "icons": {
-    "16": "icon16.png",
-    "48": "icon48.png",
-    "128": "icon128.png"
-  }
+  "name": "HTML Diff Pro",
+  "version": "3.0",
+  "description": "Capture baselines, keep history, and show animated side-by-side HTML diffs locally.",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "action": { "default_popup": "popup.html", "default_title": "HTML Diff Pro" },
+  "background": { "service_worker": "background.js" },
+  "icons": { "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "web_accessible_resources": [
+    { "resources": ["compare.html","compare.js","styles/compare.css"], "matches": ["<all_urls>"] }
+  ]
 }

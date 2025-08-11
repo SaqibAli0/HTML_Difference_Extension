@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Compare - HTML Diff Pro</title>
+<link rel="stylesheet" href="styles/compare.css"></head>
+<body>
+  <div class="top">
+    <div class="title">HTML Change Comparison</div>
+    <div id="meta" class="meta"></div>
+    <div class="legend">
+      <span class="item added">🟢 Added</span>
+      <span class="item removed">🔴 Removed</span>
+      <span class="item equal">⚪ Unchanged</span>
+    </div>
+  </div>
+  <div class="main">
+    <div class="left panel">
+      <div class="panel-head">Baseline <span id="baselineTime" class="time"></span></div>
+      <div id="left" class="code"></div>
+    </div>
+    <div class="right panel">
+      <div class="panel-head">Current <span id="currentTime" class="time"></span></div>
+      <div id="right" class="code"></div>
+    </div>
+  </div>
+  <div class="info">
+    <div id="stats"></div>
+    <div class="actions">
+      <button id="downloadBase">Download Baseline</button>
+      <button id="downloadCurr">Download Current</button>
+      <button id="closeBtn">Close</button>
+    </div>
+  </div>
+<script src="compare.js"></script>
+</body></html>
